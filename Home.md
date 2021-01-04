@@ -1,1 +1,1 @@
-Welcome to the bibliography wiki!
+ボランティアwikiへようこそ。
